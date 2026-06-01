@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>PETZONE STATION</title>
+</head>
+<body bgcolor="#FDF6EC" text="#4A3728" link="#A0522D" vlink="#8B4513" alink="#CD853F" leftmargin="0" topmargin="0">
+
+    <table width="1000" border="0" cellpadding="0" cellspacing="0" align="center" bgcolor="#FFFFFF">
+        <tr>
+            <td colspan="3" bgcolor="#696969" align="center" height="120">
+                <font face="Arial" size="6" color="#FFFFFF"><strong>🐾 PET ZONE STATION 🐾</strong></font>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="3" bgcolor="#A9A9A9" height="40" align="center">
+                <font face="Arial" size="3">
+                    <a href="index.html" style="text-decoration:none; color:#FFFFFF; padding: 10px;">BERANDA</a> | 
+                    <a href="produk.html" style="text-decoration:none; color:#FFFFFF; padding: 10px;">KATALOG PRODUK</a> | 
+                    <a href="transaksi.html" style="text-decoration:none; color:#FFFFFF; padding: 10px;"><b>RESERVASI & LAYANAN</b></a> | 
+                    <a href="kontak.html" style="text-decoration:none; color:#FFFFFF; padding: 10px;">HUBUNGI KAMI</a>
+                </font>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="3" style="padding: 30px 100px;">
+                <center>
+                    <font face="Georgia" size="5" color="#212529"><h2>Layanan & Transaksi</h2></font>
+                    <font face="Arial" size="2" color="#212529">Silakan isi formulir di bawah ini dengan lengkap untuk pemesanan produk atau booking layanan salon/hotel hewan.</font>
+                </center>
+                <br><br>
+
+                <form action="#" method="POST">
+                    <table width="100%" border="0" cellpadding="8" cellspacing="0" bgcolor="#D3D3D3" style="border-radius:8px; padding:15px;">
+                        <tr>
+                            <td width="30%"><font face="Arial" size="2" color="#212529"><b>Nama Lengkap Pemilik:</b></font></td>
+                            <td><input type="text" name="nama_pemilik" size="40" required placeholder="Contoh: Budi Santoso"></td>
+                        </tr>
+                        <tr>
+                            <td><font face="Arial" size="2" color="#212529"><b>Nomor WhatsApp:</b></font></td>
+                            <td><input type="tel" name="no_hp" size="20" required placeholder="08xxxxxxxxxx"></td>
+                        </tr>
+                        <tr>
+                            <td><font face="Arial" size="2" color="#212529"><b>Jenis Hewan Peliharaan:</b></font></td>
+                            <td>
+                                <input type="radio" name="jenis_hewan" value="Kucing"> Kucing
+                                <input type="radio" name="jenis_hewan" value="Anjing"> Anjing
+                                <input type="radio" name="jenis_hewan" value="Lainnya"> Lainnya
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><font face="Arial" size="2" color="#212529"><b>Jenis Layanan / Pembelian:</b></font></td>
+                            <td>
+                                <select name="layanan">
+                                    <option value="beli_produk">Hanya Membeli Produk Toko</option>
+                                    <option value="grooming_sehat">Pet Grooming Sehat & Wangi</option>
+                                    <option value="pet_hotel">Penitipan Hewan (Pet Hotel) / Hari</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><font face="Arial" size="2" color="#212529"><b>Tanggal Kedatangan / Pengiriman:</b></font></td>
+                            <td><input type="date" name="tanggal_transaksi"></td>
+                        </tr>
+                        <tr>
+                            <td valign="top"><font face="Arial" size="2" color="#212529"><b>Catatan Tambahan / Alamat:</b></font></td>
+                            <td><textarea name="catatan" rows="4" cols="45" placeholder="Tuliskan alamat pengiriman atau keluhan kondisi peliharaan jika booking grooming..."></textarea></td>
+                        </tr>
+                        <tr>
+                            <td><font face="Arial" size="2" color="#212529"><b>Metode Pembayaran:</b></font></td>
+                            <td>
+                                <select name="pembayaran">
+                                    <option value="transfer_bca">Transfer Bank BCA</option>
+                                    <option value="e_wallet">E-Wallet (Dana / GoPay / OVO)</option>
+                                    <option value="cod">Bayar di Tempat (COD) / di Pet Shop</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td><br>
+                                <input type="submit" value="Kirim Formulir Pesanan" style="cursor:pointer; background-color:#696969; color:white; font-weight:bold; padding:8px 15px; border:none; border-radius:4px;">
+                                <input type="reset" value="Reset Form" style="cursor:pointer; background-color:#696969; color:white; padding:8px 15px; border:none; border-radius:4px;">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="3" bgcolor="#696969" height="50" align="center">
+                <font face="Arial" size="2" color="#FFFFFF">© 2026 Pet Zone Station. All Rights Reserved.</font>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html> 
